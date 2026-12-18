@@ -62,16 +62,18 @@ export function SiteFooter() {
           <div className="md:col-span-2">
             <p className="eyebrow !text-canvas/50 mb-4">Social</p>
             <ul className="space-y-2.5 text-[14px]">
-              <li>
-                <a
-                  href={site.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-canvas/70 hover:text-accent transition"
-                >
-                  LinkedIn ↗
-                </a>
-              </li>
+              {site.socialLinks.map(({ label, key }) => (
+                <li key={key}>
+                  <a
+                    href={site.social[key]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-canvas/70 hover:text-accent transition"
+                  >
+                    {label} ↗
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 

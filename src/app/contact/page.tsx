@@ -82,15 +82,18 @@ export default function ContactPage() {
                 </div>
                 <div className="border-t border-line-strong pt-6">
                   <dt className="eyebrow">Follow</dt>
-                  <dd className="mt-3 flex gap-6">
-                    <a
-                      href={site.social.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="display text-xl text-ink link-underline"
-                    >
-                      LinkedIn ↗
-                    </a>
+                  <dd className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
+                    {site.socialLinks.map(({ label, key }) => (
+                      <a
+                        key={key}
+                        href={site.social[key]}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="display text-xl text-ink link-underline"
+                      >
+                        {label} ↗
+                      </a>
+                    ))}
                   </dd>
                 </div>
                 <div className="border-t border-line-strong pt-6">
