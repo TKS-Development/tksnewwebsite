@@ -77,7 +77,7 @@ export default async function LocationPage({
       "CRM Implementation",
       "Workflow Automation",
     ],
-    sameAs: [site.social.linkedin],
+    sameAs: Object.values(site.social),
   };
 
   return (

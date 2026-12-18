@@ -79,7 +79,7 @@ const jsonLd = {
       itemOffered: { "@type": "Service", name },
     })),
   },
-  sameAs: [site.social.linkedin],
+  sameAs: Object.values(site.social),
 };
 
 const partners = [
